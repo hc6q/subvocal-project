@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+sounddevice
+pandas
+tensorflow>=2.15.0
