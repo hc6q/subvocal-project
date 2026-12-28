@@ -1,0 +1,19 @@
+# Ignore all .h5 model files (trained models are generated on first run)
+*.h5
+
+# Ignore Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyw
+
+# Ignore Python cache directories
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyw
+
+# Ignore environment variables and logs
+.env
+*.env
+*.log
